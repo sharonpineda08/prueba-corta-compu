@@ -1,0 +1,36 @@
+header{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvkcRuu5zfapkr4H99Hod9jT49dzeaUmc0Aw&s);
+    background-size:  100px ;
+    background-repeat: no-repeat;
+    background-position: left;
+    background-color: #8a1d1d;
+    
+}
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: url(https://tentulogo.com/wp-content/uploads/2021/09/ferrari-logo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 20px;
+}
+
+
+
+footer{
+    color: black;
+    text-align: center;
+}
+
+.Elemento::before{
+    content:"☀️";
+}
+.Elemento::after{
+    content: "✅";
+}
+
+.a:hover{
+    color: #8a1d1d;
+}
+.b:focus{
+    color: #f6e609;
+}
